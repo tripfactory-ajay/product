@@ -2,8 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ORN — Commercial Structure Review</title>
+<title>ORN — Commercial Structure Review v1775975973</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* ═══════════════════════════════════════════════════════
@@ -245,16 +248,18 @@ tr:hover td{background:#faf9f5}
 .orn-header{
   background:var(--white);
   border-bottom:1px solid var(--border);
-  padding:14px var(--px);
+  padding:12px var(--px);
   display:flex;
   align-items:center;
-  gap:16px;
+  gap:12px;
   flex-shrink:0;
   flex-wrap:nowrap;
+  min-width:0;
+  overflow:hidden;
 }
 .orn-header-title{flex-shrink:0;margin-right:4px}
-.orn-title{font-size:20px;font-weight:800;color:var(--black);letter-spacing:-.3px;line-height:1.1;margin:3px 0 4px}
-.orn-subtitle{font-size:11.5px;color:var(--muted);white-space:nowrap}
+.orn-title{font-size:17px;font-weight:800;color:var(--black);letter-spacing:-.3px;line-height:1.1;margin:2px 0 3px}
+.orn-subtitle{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .orn-controls{display:flex;align-items:center;gap:7px;flex-shrink:0}
 .ctrl-label{font-family:"DM Mono",monospace;font-size:8px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
 .ctrl-sep{width:1px;height:16px;background:var(--border);flex-shrink:0}
@@ -321,10 +326,10 @@ tr:hover td{background:#faf9f5}
 #clear-btn{background:none;border:1px solid #fca5a5;color:var(--accent);padding:3px 9px;border-radius:4px;font-size:10px;font-weight:600;cursor:pointer}
 #fill-disp{font-family:'DM Mono',monospace;font-size:10px;color:var(--muted);margin-left:auto}
 
-.org-scroll{overflow-x:auto;overflow-y:visible;padding:20px 0 48px;background:var(--bg);display:flex;justify-content:center}
+.org-scroll{overflow-x:auto;overflow-y:visible;padding:20px 16px 48px;background:var(--bg);display:flex;justify-content:center}
 
 /* Centred tree */
-.org-root{display:inline-flex;flex-direction:column;align-items:center;gap:0}
+.org-root{display:flex;flex-direction:column;align-items:center;gap:0;width:100%}
 .cpso-wrap{display:flex;flex-direction:column;align-items:center}
 .conn-v{width:2px;height:14px;background:#c5cdd9;flex-shrink:0}
 
@@ -332,7 +337,7 @@ tr:hover td{background:#faf9f5}
 #conn-h-bar{position:relative;height:14px;align-self:center}
 
 /* Division strip */
-.div-strip{display:flex;gap:10px;align-items:flex-start;justify-content:center}
+.div-strip{display:flex;gap:10px;align-items:flex-start;justify-content:center;flex-wrap:nowrap}
 
 /* Division */
 .division{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;flex-shrink:0;min-width:0}
@@ -469,9 +474,9 @@ tr:hover td{background:#faf9f5}
     </div>
     <div class="ghdr-r">
       <div class="ghdr-stats">
-        <div class="gstat"><div class="n">84</div><div class="l">Current</div></div>
-        <div class="gstat"><div class="n r">−18</div><div class="l">Reduction</div></div>
-        <div class="gstat"><div class="n g">~66</div><div class="l">Optimised</div></div>
+        <div class="gstat"><div class="n">84</div><div class="l">TripFactory</div></div>
+        <div class="gstat"><div class="n r">−26</div><div class="l">Reduction</div></div>
+        <div class="gstat"><div class="n g">~58</div><div class="l">ORN Structure</div></div>
       </div>
       <div class="guser" id="g-user-label"></div>
       <button class="gbtn" onclick="doLogout()">Sign Out</button>
@@ -497,9 +502,9 @@ tr:hover td{background:#faf9f5}
           <p>A full assessment of the current commercial structure across product, contracting, CAM operations, and global locations — with a proposed optimised setup under ORN leadership.</p>
         </div>
         <div class="home-hero-stats">
-          <div class="hstat"><div class="hn w">84</div><div class="hl">Current staff</div></div>
-          <div class="hstat"><div class="hn r">−18</div><div class="hl">Proposed cut</div></div>
-          <div class="hstat"><div class="hn g">~66</div><div class="hl">Optimised</div></div>
+          <div class="hstat"><div class="hn w">84</div><div class="hl">TripFactory staff</div></div>
+          <div class="hstat"><div class="hn r">−26</div><div class="hl">Reduction</div></div>
+          <div class="hstat"><div class="hn g">~58</div><div class="hl">ORN structure</div></div>
         </div>
       </div>
 
@@ -552,7 +557,7 @@ tr:hover td{background:#faf9f5}
           <div class="fcard-icon">✅</div>
           <div class="fcard-title">Opportunity: Clean Restructure</div>
           <div class="fcard-body">No forced redundancies required. Natural API contract expiry removes 7 heads. Sandhya's exit gives a further reduction. 3 management merges and a regrading of 2 Directors complete the picture — leaving a leaner, function-first team under one commercial owner.</div>
-          <div class="fcard-meta">−18 headcount · 0 forced redundancies · 64 new role slots</div>
+          <div class="fcard-meta">−26 headcount · 0 forced redundancies · 58 role slotse slots</div>
         </div>
 
       </div>
@@ -576,7 +581,45 @@ tr:hover td{background:#faf9f5}
       </div>
 
     </div>
-  </div>
+  
+      <hr class="divider">
+      <div class="sh-tag" style="margin-bottom:8px;">Abbreviation Key</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:8px;">
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:6px;padding:12px 14px;">
+          <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:6px;">Roles</div>
+          <table style="width:100%;font-size:12px;border-collapse:collapse;">
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);width:60px;">GCPSO</td><td style="padding:3px 0;color:#555;">Global Chief of Product &amp; Supply Officer</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">CPSO</td><td style="padding:3px 0;color:#555;">Chief Product &amp; Supply Officer</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">DPC</td><td style="padding:3px 0;color:#555;">Destination Product Contractor</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">PM</td><td style="padding:3px 0;color:#555;">Product Manager</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">MICE</td><td style="padding:3px 0;color:#555;">Meetings, Incentives, Conferences &amp; Events</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">CAM</td><td style="padding:3px 0;color:#555;">Contract Account Management</td></tr>
+          </table>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:6px;padding:12px 14px;">
+          <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700;margin-bottom:6px;">Divisions</div>
+          <table style="width:100%;font-size:12px;border-collapse:collapse;">
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);width:60px;">MICE Div</td><td style="padding:3px 0;color:#555;">Groups &amp; Events commercial division</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">Prod Div</td><td style="padding:3px 0;color:#555;">Regional product contracting division</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">Conn Div</td><td style="padding:3px 0;color:#555;">Connectivity — channel managers &amp; APIs</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">DMC</td><td style="padding:3px 0;color:#555;">Destination Management Company</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">FIT</td><td style="padding:3px 0;color:#555;">Fully Independent Travel</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">ROTW</td><td style="padding:3px 0;color:#555;">Rest of World</td></tr>
+          </table>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:6px;padding:12px 14px;">
+          <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--a3);font-weight:700;margin-bottom:6px;">Metrics &amp; Status</div>
+          <table style="width:100%;font-size:12px;border-collapse:collapse;">
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);width:60px;">QC</td><td style="padding:3px 0;color:#555;">Quality Control</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">SS</td><td style="padding:3px 0;color:#555;">Stop Sale (inventory management)</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">B2B</td><td style="padding:3px 0;color:#555;">Business-to-Business</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">B2C</td><td style="padding:3px 0;color:#555;">Business-to-Consumer</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">SLA</td><td style="padding:3px 0;color:#555;">Service Level Agreement</td></tr>
+            <tr><td style="padding:3px 0;font-weight:700;color:var(--black);">WFH</td><td style="padding:3px 0;color:#555;">Work From Home</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
 
   <!-- ════════ TAB 2 — TRIPFACTORY PRODUCT & SUPPLY (Current) ════════ -->
   <div id="tab-current" class="panel">
@@ -646,28 +689,12 @@ tr:hover td{background:#faf9f5}
         <button id="clear-btn" onclick="clearAll()">✕ Clear</button>
         <button id="save-btn" onclick="saveAlloc()">💾 Save</button>
       </div>
-      <!-- Expanded stats box: now vs new with full white labels -->
+      <!-- 4-stat black box -->
       <div class="orn-stats">
-        <div class="orn-stat-group">
-          <div class="orn-stat-group-label">Now</div>
-          <div class="orn-stat"><div class="orn-stat-n white">84</div><div class="orn-stat-l">Current staff</div></div>
-          <div class="orn-stat"><div class="orn-stat-n white">10</div><div class="orn-stat-l">Contracting heads</div></div>
-          <div class="orn-stat"><div class="orn-stat-n white">5</div><div class="orn-stat-l">Product mgmt layers</div></div>
-        </div>
-        <div class="orn-stats-divider"></div>
-        <div class="orn-stat-group">
-          <div class="orn-stat-group-label">Reductions</div>
-          <div class="orn-stat"><div class="orn-stat-n red">−7</div><div class="orn-stat-l">API staff exit Apr</div></div>
-          <div class="orn-stat"><div class="orn-stat-n red">−5</div><div class="orn-stat-l">Mgmt merges &amp; no backfill</div></div>
-          <div class="orn-stat"><div class="orn-stat-n red">−6</div><div class="orn-stat-l">Contractors 3→1 per PM</div></div>
-        </div>
-        <div class="orn-stats-divider"></div>
-        <div class="orn-stat-group">
-          <div class="orn-stat-group-label">New</div>
-          <div class="orn-stat"><div class="orn-stat-n green">~66</div><div class="orn-stat-l">Optimised headcount</div></div>
-          <div class="orn-stat"><div class="orn-stat-n amber">64</div><div class="orn-stat-l">New structure role slots</div></div>
-          <div class="orn-stat"><div class="orn-stat-n green">3</div><div class="orn-stat-l">Functional divisions</div></div>
-        </div>
+        <div class="orn-stat"><div class="orn-stat-n white">84</div><div class="orn-stat-l">TripFactory</div></div>
+        <div class="orn-stat"><div class="orn-stat-n red">−26</div><div class="orn-stat-l">Reduction</div></div>
+        <div class="orn-stat"><div class="orn-stat-n green">~58</div><div class="orn-stat-l">ORN Structure</div></div>
+        <div class="orn-stat"><div class="orn-stat-n amber">58</div><div class="orn-stat-l">ORN Roles</div></div>
       </div>
     </div>
     <div class="org-scroll" id="org-scroll">
@@ -825,7 +852,7 @@ tr:hover td{background:#faf9f5}
             <p style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--warn);margin-bottom:9px;">QC Sheet — 1,065 Records</p>
             <div class="sg4" style="grid-template-columns:repeat(2,1fr);gap:9px;margin-bottom:12px;">
               <div class="sc green"><div class="big">638</div><div class="lbl">Completed QC</div></div>
-              <div class="sc amber"><div class="big">64</div><div class="lbl">QC Pending</div></div>
+              <div class="sc amber"><div class="big">58</div><div class="lbl">QC Pending</div></div>
               <div class="sc red"><div class="big">21</div><div class="lbl">On Hold</div></div>
               <div class="sc"><div class="big">13</div><div class="lbl">Not Assigned</div></div>
             </div>
@@ -929,10 +956,6 @@ const ROLES=[
     jd:['Manages European groups and MICE product sourcing','Contracts venues, hotels and activity providers for groups','Builds Europe group itineraries and event packages','Reports to Director of MICE']},
   {id:'gm-rotw',t:'mice',label:'Groups Manager — ROTW',sub:'Rest of World groups',slots:1,
     jd:['Manages ROTW groups and MICE product sourcing','Contracts suppliers in Asia, Americas, Middle East for groups','Reports to Director of MICE']},
-  {id:'con-mice-eu',t:'con',label:'Contractor — Europe MICE',sub:'MICE contracts ×1',slots:1,
-    jd:['Loads and manages European MICE contracts in CAM','Processes group venue and hotel agreements','Reports to Groups Manager Europe']},
-  {id:'con-mice-rotw',t:'con',label:'Contractor — ROTW MICE',sub:'MICE contracts ×1',slots:1,
-    jd:['Loads and manages ROTW MICE contracts in CAM','Processes international group agreements','Reports to Groups Manager ROTW']},
   {id:'sup-mice-load',t:'sup',label:'Contract Loading',sub:'MICE division ×6',slots:6,
     jd:['Loads all MICE and group contracts into CAM system','Manages contract queue and audit pipeline','Reports to Director of MICE']},
   {id:'sup-mice-cre',t:'sup',label:'Product Creation',sub:'MICE website team ×6',slots:6,
@@ -941,26 +964,16 @@ const ROLES=[
     jd:['Provides quote assistance for group and MICE enquiries','Handles custom group itinerary requests','Reports to Director of MICE']},
   {id:'dir-prod',t:'dir',label:'Director of Product',sub:'All product regions',slots:1,
     jd:['Manages all regional Product Managers day-to-day','Reviews and approves all supplier contracts','Drives product quality, pricing benchmarks and SLAs']},
-  {id:'pm-eu',t:'pm',label:'PM — Europe',sub:'EU leisure · cities · MICE',slots:1,
+  {id:'pm-eu',t:'pm',label:'DPC — Europe',sub:'Destination Product Contractor',slots:1,
     jd:['Sources and negotiates all European product contracts','Manages European country partner relationships','Monitors competitor pricing continuously']},
-  {id:'pm-me',t:'pm',label:'PM — Middle East',sub:'UAE · Gulf · Jordan',slots:1,
+  {id:'pm-me',t:'pm',label:'DPC — Middle East',sub:'Destination Product Contractor',slots:1,
     jd:['Sources and contracts GCC and Middle East product','Negotiates group and FIT rates','Works with Dubai office on on-ground contracting']},
-  {id:'pm-sea',t:'pm',label:'PM — SE Asia & Pacific',sub:'Thailand · Bali · Pacific',slots:1,
+  {id:'pm-sea',t:'pm',label:'DPC — SE Asia & Pacific',sub:'Destination Product Contractor',slots:1,
     jd:['Leads contracting across SE Asia and Pacific portfolio','Negotiates with hotels, activity operators and DMCs','Ensures product availability and pricing competitiveness']},
-  {id:'pm-ind',t:'pm',label:'PM — India & Subcontinent',sub:'India · Aus · NZ · Domestic',slots:1,
+  {id:'pm-ind',t:'pm',label:'DPC — India & Subcontinent',sub:'Destination Product Contractor',slots:1,
     jd:['Manages India subcontinent, Oceania and domestic India portfolio','Covers India, Australia, NZ, Pacific AND all domestic destinations','Contracts hotels, activities and transport operators']},
-  {id:'pm-usa',t:'pm',label:'PM — USA & South America',sub:'USA · Theme Parks · LatAm',slots:1,
+  {id:'pm-usa',t:'pm',label:'DPC — USA & South America',sub:'Destination Product Contractor',slots:1,
     jd:['Leads contracting across USA, Americas and Caribbean','Negotiates theme park packages and USA hotel contracts','Manages Latin America destination product and partners']},
-  {id:'con-eu',t:'con',label:'Contractor — Europe',sub:'Leisure · Cities ×1',slots:1,
-    jd:['Loads European leisure and city contracts in CAM','Processes hotel and tour agreements','Reports to PM Europe']},
-  {id:'con-me',t:'con',label:'Contractor — Middle East',sub:'Gulf · UAE ×1',slots:1,
-    jd:['Loads Middle East and UAE contracts in CAM','Processes hotel and activity agreements','Reports to PM Middle East']},
-  {id:'con-sea',t:'con',label:'Contractor — SE Asia',sub:'Thailand · Bali ×1',slots:1,
-    jd:['Loads SE Asia hotel and DMC contracts in CAM','Reports to PM SE Asia & Pacific']},
-  {id:'con-ind',t:'con',label:'Contractor — India & Sub',sub:'India · Aus · NZ ×1',slots:1,
-    jd:['Loads India, Oceania, domestic and Pacific contracts in CAM','Reports to PM India & Subcontinent']},
-  {id:'con-usa',t:'con',label:'Contractor — USA & Americas',sub:'Theme Parks · USA ×1',slots:1,
-    jd:['Loads USA, theme park and Latin America contracts','Reports to PM USA & South America']},
   {id:'sup-prod-load',t:'sup',label:'Contract Loading Team',sub:'Product division ×6',slots:6,
     jd:['Loads all product contracts into CAM system across all regions','Manages 2–5 contracts simultaneously through audit queue','Reports to Director of Product']},
   {id:'sup-prod-cre',t:'sup',label:'Product Creation',sub:'Website team ×6',slots:6,
@@ -1094,13 +1107,11 @@ function renderOrg(){
   strip.appendChild(makeDivision('🎯 MICE Division','dh-m',[
     {tier:'Director',ids:['dir-mice']},
     {tier:'Group Managers',ids:['gm-eu','gm-rotw']},
-    {tier:'Contractors',ids:['con-mice-eu','con-mice-rotw']},
     {tier:'Support Teams',ids:['sup-mice-load','sup-mice-cre','sup-mice-sales']},
   ]));
   strip.appendChild(makeDivision('📦 Product Division','dh-p',[
     {tier:'Director',ids:['dir-prod']},
-    {tier:'Product Managers',ids:['pm-eu','pm-me','pm-sea','pm-ind','pm-usa']},
-    {tier:'Contractors (×1 each)',ids:['con-eu','con-me','con-sea','con-ind','con-usa']},
+    {tier:'DPC — Destination Product Contractors',ids:['pm-eu','pm-me','pm-sea','pm-ind','pm-usa']},
     {tier:'Support Teams',ids:['sup-prod-load','sup-prod-cre','sup-prod-sales']},
   ]));
   strip.appendChild(makeDivision('🔗 Connectivity','dh-c',[
